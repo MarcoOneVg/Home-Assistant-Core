@@ -19,6 +19,7 @@ DATA_PREFERENCES: HassKey[AITaskPreferences] = HassKey(f"{DOMAIN}_preferences")
 
 SERVICE_GENERATE_DATA = "generate_data"
 
+ATTR_SYSTEM_PROMPT: Final = "system_prompt"
 ATTR_INSTRUCTIONS: Final = "instructions"
 ATTR_TASK_NAME: Final = "task_name"
 ATTR_STRUCTURE: Final = "structure"
